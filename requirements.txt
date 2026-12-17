@@ -1,0 +1,9 @@
+tensorflow==2.21.0
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+wfdb
+tqdm
+gradio
