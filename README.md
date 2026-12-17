@@ -54,23 +54,7 @@ Age and sex inputs are supported in the code but were turned off for this run.
 
 The 95% confidence interval for macro AUC is 0.933 to 0.946 (patient-level bootstrap).
 
-## Repository structure
 
-```
-├── app.py              Gradio app for testing the trained model
-├── notebooks/          Original Kaggle notebook
-├── ptbxl_outputs/      Trained model, normalization stats, classes, thresholds
-├── src/
-│   ├── config.py       Settings
-│   ├── data.py         Loading, labels and patient split
-│   ├── preprocessing.py  Filtering, normalization, class weights
-│   ├── model.py        CNN + Bi-LSTM and loss
-│   ├── train.py        Training entry point
-│   └── evaluate.py     Thresholds, metrics and plots
-├── requirements.txt
-├── CHANGELOG.md
-└── README.md
-```
 
 ## Setup
 
